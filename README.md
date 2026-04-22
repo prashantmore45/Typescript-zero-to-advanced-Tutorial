@@ -105,7 +105,3 @@ This project is open source and available for educational purposes.
 This tutorial repository is designed to help developers master TypeScript through hands-on practice and real-world examples.
 
 ---
-
-**Happy Learning! 🎉**
-
-Start your TypeScript journey with Lesson 01 and build your way up to becoming a TypeScript expert!
